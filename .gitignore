@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local paper copies
+/01-Papers/*/*/paper.pdf
