@@ -2,7 +2,7 @@
 
 - 來源：[IEEE Xplore 11603762](https://ieeexplore.ieee.org/document/11603762) · [DOI](https://doi.org/10.1109/RBME.2026.3704162)
 - 作者：Ali Abdollahi、Mohammad Amin Rezaei、Xi Wang、Dejia Cai、Sunan He、Seyed Moein Ayyoubzadeh、Yuxiang Nie、Hao Chen（通訊作者）
-- 刊物：[IEEE Reviews in Biomedical Engineering](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4664312)。原文 p. 1 標示 Methodological Review，2026 年 6 月 3 日接受，頁碼尚未定稿。期刊連結未作為分區或排名證據。
+- 刊物：[IEEE Reviews in Biomedical Engineering](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4664312)。原文 p. 1 標示 Methodological Review，2026 年 6 月 3 日接受，頁碼尚未定稿。
 - 主題：醫療 AI、代理系統、臨床驗證
 - 閱讀：已整理
 - 簡報：1/4 大綱已整理
@@ -10,6 +10,14 @@
 - Notion：[論文筆記](https://app.notion.com/p/4455bc42d321810f9423e044432df103)
 
 [15 分鐘報告安排](slides/README.md) · 頁碼依本機 paper.pdf。下文依主文整理，案例和評估工具均為作者引述或示意，未獨立複核各篇研究及另附補充資料。
+
+#### 期刊指標｜IEEE Reviews in Biomedical Engineering
+- **2025 年 JCR 分區與排名**　生物醫學工程（Engineering, Biomedical，SCIE）依影響因子排名第 **6/130**，屬 **Q1**，位居前 5%。
+- **2025 年期刊影響因子（JIF）**　**16.0**，五年影響因子為 16.7。
+- **2025 年期刊引文指標（JCI）**　2.5，在同一類別也排名第 6/130，分區為 Q1。
+- **Scopus 期刊引文分數（CiteScore）**　**36.2**。IEEE 截圖未顯示統計年度，年度待確認。
+
+資料依兩張截圖整理。分區、排名、JIF 與 JCI 見 [Web of Science 期刊資訊（JCR 2025，北科大館藏連結）](https://www-webofscience-com.search.lib.ntut.edu.tw/wos/woscc/full-record/WOS:001824329800001)，CiteScore 見 [IEEE Xplore 期刊首頁](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4664312)。
 
 ## 先掌握作者的問題｜摘要、§I，pp. 1–3
 

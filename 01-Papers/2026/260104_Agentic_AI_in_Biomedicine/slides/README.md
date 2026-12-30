@@ -12,11 +12,13 @@
 - **發表期刊**　[IEEE Reviews in Biomedical Engineering](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4664312)
 - **類型與版本**　方法論綜述，2026 年 6 月 3 日接受。此為接受日期，正式卷期另查。[數位物件識別碼](https://doi.org/10.1109/RBME.2026.3704162)（原文第 1 頁）
 
-### 期刊指標｜報告前核對
-- **期刊等級**　[期刊引證報告](https://jcr.clarivate.com/) 的影響因子分區待核對。需同列指標年、學科類別與分區，跨類別時分列。
-- **期刊分數**　暫採 [Scopus 期刊引文分數（CiteScore）](https://www.scopus.com/sources)，年度與分數待核對。
-- **影響因子**　[期刊引證報告](https://jcr.clarivate.com/) 的年度期刊影響因子（JIF）待核對，與分區採同一指標年。可用刊號 1937-3333 查詢。
-- 上述指標描述期刊整體。論文首頁未列數值，查證前不口述分區及分數。
+### 期刊指標｜IEEE Reviews in Biomedical Engineering
+- **2025 年 JCR 分區與排名**　生物醫學工程（Engineering, Biomedical，SCIE）依影響因子排名第 **6/130**，屬 **Q1**，位居前 5%。
+- **2025 年期刊影響因子（JIF）**　**16.0**，五年影響因子為 16.7。
+- **2025 年期刊引文指標（JCI）**　2.5，在同一類別也排名第 6/130，分區為 Q1。
+- **Scopus 期刊引文分數（CiteScore）**　**36.2**。IEEE 截圖未顯示統計年度，年度待確認。
+
+資料依兩張截圖整理。分區、排名、JIF 與 JCI 見 [Web of Science 期刊資訊（JCR 2025，北科大館藏連結）](https://www-webofscience-com.search.lib.ntut.edu.tw/wos/woscc/full-record/WOS:001824329800001)，CiteScore 見 [IEEE Xplore 期刊首頁](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4664312)。
 
 ## 2. 研究背景｜為什麼作者要寫這篇綜述？（2 分鐘）
 - **臨床需求**　病歷、影像與檢驗結果可能分批到達，資料分布和工具也會改變。每一步都受臨床權限與流程限制。
