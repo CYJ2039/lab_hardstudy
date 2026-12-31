@@ -9,7 +9,7 @@
 - 復現：未安排
 - Notion：[論文筆記](https://app.notion.com/p/4455bc42d321810f9423e044432df103)
 
-[精讀問題集（26 題）](questions.md) · [15 分鐘報告安排](slides/README.md) · 頁碼依本機 paper.pdf。下文依主文整理，案例和評估工具均為作者引述或示意，未獨立複核各篇研究及另附補充資料。
+[精讀問題集（30 題）](questions.md) · [15 分鐘報告安排](slides/README.md) · 頁碼依本機 paper.pdf。下文依主文整理，案例和評估工具均為作者引述或示意，未獨立複核各篇研究及另附補充資料。
 
 #### 期刊指標｜IEEE Reviews in Biomedical Engineering
 - **2025 年 JCR 分區與排名**　生物醫學工程（Engineering, Biomedical，SCIE）依影響因子排名第 **6/130**，屬 **Q1**，位居前 5%。
